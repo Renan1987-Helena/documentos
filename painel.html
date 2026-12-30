@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data:; connect-src https: http://localhost:*; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<title>Painel de legalização</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link href="estilo.css" rel="stylesheet">
+</head>
+<body>
+<header class="topo"><div class="w" style="padding-block:18px 24px"><div class="marca"><div class="logo"><b>RS<svg viewBox="0 0 40 96" aria-hidden="true" fill="#d4a84b"><rect y="56" width="10" height="40" rx="2"/><rect x="15" y="32" width="10" height="64" rx="2"/><rect x="30" y="6" width="10" height="90" rx="2"/></svg></b><span>Contabilidade<small>Legalização de empresas</small></span></div><button id="sair" hidden>Sair</button></div><h1 id="tit" style="margin-top:20px;font-size:clamp(25px,5vw,36px);overflow-wrap:anywhere">Painel de legalização</h1></div></header>
+<main class="w" id="corpo" style="padding-block:24px 60px;min-height:60vh"></main>
+<div id="aviso" role="status" hidden></div>
+<script src="lib/supabase.js"></script><script src="lib/pdf-lib.min.js"></script><script src="config.js"></script><script src="comum.js"></script><script src="painel.js"></script>
+</body>
+</html>
